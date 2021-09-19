@@ -33,5 +33,7 @@ After the new features pass the manual and automated testing.
 **How do you gather feedback from the customer and/or end users?**
 
 In face-to-face meetings and via email.
-What is the definition of DONE on a task
+
+**What is the definition of DONE on a task**
+
 Tasks can be considered done after a code review is completed (accepted by at least 2 developers) and verification passes.
