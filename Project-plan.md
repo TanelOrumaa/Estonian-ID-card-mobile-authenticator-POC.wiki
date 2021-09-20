@@ -54,4 +54,4 @@ Tasks can be considered done after a code review is completed (accepted by at le
 1. [MOB-35](https://tvp-mobile-authentication.atlassian.net/browse/MOB-35) Create a view to ask the user for CAN (Card Access Number) and store it in LocalStorage
 1. [MOB-36](https://tvp-mobile-authentication.atlassian.net/browse/MOB-36) Create transitions between views
 
-There is one task out of 13 with a time estimate over 16 hours (MOB-15) (<10%). No task exceeds 40 hours.
+There is one task out of 15 with a time estimate over 16 hours (MOB-15) (<10%). No task exceeds 40 hours.
