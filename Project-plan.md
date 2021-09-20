@@ -51,5 +51,7 @@ Tasks can be considered done after a code review is completed (accepted by at le
 1. [MOB-24](https://tvp-mobile-authentication.atlassian.net/browse/MOB-24) Implement notifications to the user
 1. [MOB-26](https://tvp-mobile-authentication.atlassian.net/browse/MOB-26) Document error codes
 1. [MOB-33](https://tvp-mobile-authentication.atlassian.net/browse/MOB-33) Set up CI/CD for the project
+1. [MOB-35](https://tvp-mobile-authentication.atlassian.net/browse/MOB-35) Create a view to ask the user for CAN (Card Access Number) and store it in LocalStorage
+1. [MOB-36](https://tvp-mobile-authentication.atlassian.net/browse/MOB-36) Create transitions between views
 
 There is one task out of 13 with a time estimate over 16 hours (MOB-15) (<10%). No task exceeds 40 hours.
