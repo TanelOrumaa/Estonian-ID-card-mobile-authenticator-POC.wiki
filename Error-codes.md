@@ -10,7 +10,6 @@ Expands on https://github.com/SK-EID/MID#326-error-conditions
 | 404 | Session does not exist | Session does not exist or has expired |
 | 405 | Method not allowed | _To be specified_ |
 | 408 | Timeout | The request timed out or communication with the ID-card took too long |
-| 418 | I'm a teapot | Failed to brew coffee with tea pot or app doesn't want to do this request |
 | 429 | Too many requests | The client sent too many requests in a given amount of time |
 | 444 | Cancelled | User cancelled authentication or exited the authentication app |
 | 445 | Card expired | Authentication failed due to expired ID-card |
