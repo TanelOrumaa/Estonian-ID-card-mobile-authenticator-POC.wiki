@@ -13,7 +13,7 @@ Main information exchange is conducted through in-person meetings. Specifying sm
 # Work process
 **How and using what materials is the customer going to understand what you are going to build?**
 
-The customer has access to the project during the entire process via the open source GitHub repository and we will discuss with the customer what we are building during the in-person meetings as well.
+The customer has access to the project during the entire process via the open source GitHub repository and we will discuss with the customer what we are building during the in-person meetings as well. During the meetings the customer will see the necessary documentation related to the project (such as UI sketches) and the current state of the working application. 
 
 **How do you determine that the customer is accepting your solution proposal?**
 
