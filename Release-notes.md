@@ -13,7 +13,7 @@ More information about using real devices with Android studio: https://developer
 
 The second and more reliable option is to get the .apk that is generated under the Artifacts of GitHub Actions when the project is built. Download the .apk file and move it to the smartphone and install it (phone permissions might have to be changed because it is not installed through Google Play). After the application has been installed it should open as any other application. 
 
-More info about installing third party applications to the Android phones: https://www.androidauthority.com/how-to-install-apks-31494/  
+More info about installing third party applications on the Android phones: https://www.androidauthority.com/how-to-install-apks-31494/  
 
 **NB! Before using the application make sure that the NFC is enabled on the phone, otherwise information can not be read from the ID card.**
 
