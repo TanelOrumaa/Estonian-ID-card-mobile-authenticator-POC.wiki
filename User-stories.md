@@ -29,6 +29,7 @@ As a user, I want to use the authentication app for authenticating myself on a w
 As a user, I want to use the authentication app to give a signature while on a website in a mobile browser with an Estonian ID card, so that I can verify that the functionality works on the test website.
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
 * [MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
+* [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
 * [MOB-42](https://tvp-mobile-authentication.atlassian.net/browse/MOB-42)
 * [MOB-46](https://tvp-mobile-authentication.atlassian.net/browse/MOB-46)
 
