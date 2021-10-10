@@ -37,7 +37,7 @@ In face-to-face meetings and via email.
 Tasks can be considered done after a code review is completed (accepted by at least 2 developers) and verification passes.
 
 # Scope
-**Tasks for Sprint 2:**
+### Tasks for Sprint 2:
 1. [MOB-7](https://tvp-mobile-authentication.atlassian.net/browse/MOB-7) Create an UML diagram for the authentication app
 1. [MOB-9](https://tvp-mobile-authentication.atlassian.net/browse/MOB-9) Set up a base Android project (empty activity)
 1. [MOB-11](https://tvp-mobile-authentication.atlassian.net/browse/MOB-11) Create UI paper prototype
@@ -55,3 +55,10 @@ Tasks can be considered done after a code review is completed (accepted by at le
 1. [MOB-36](https://tvp-mobile-authentication.atlassian.net/browse/MOB-36) Create transitions between views
 
 There is one task out of 15 with a time estimate over 16 hours (MOB-15) (<10%). No task exceeds 40 hours.
+
+### Tasks for Sprint 3: 
+1. [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37) Implement the option to switch between Estonian and English  
+1. [MOB-38](https://tvp-mobile-authentication.atlassian.net/browse/MOB-38) Implement a settings menu for the application  
+1. [MOB-39](https://tvp-mobile-authentication.atlassian.net/browse/MOB-39) Implement CAN (Card Authentication Number) saving to the phone  
+1. [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40) Reorganizing the entire navigation of the app  
+1. [MOB-41](https://tvp-mobile-authentication.atlassian.net/browse/MOB-41) Creating a base for the test app that can launch authentication app and recieve results
