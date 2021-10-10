@@ -27,9 +27,11 @@ As a user, I want the authentication app to require me to enter a valid PIN code
 
 ### USF3
 As a user, I want the authentication app to give me the option to use biometric authentication instead of entering PIN 1, because it’s more convenient and faster.
+
 **Related tasks**
 * [MOB-28](https://tvp-mobile-authentication.atlassian.net/browse/MOB-28)
 * [MOB-38](https://tvp-mobile-authentication.atlassian.net/browse/MOB-38)
+
 **Related mockups**
 
 ### USF4
