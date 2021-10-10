@@ -18,10 +18,10 @@ User
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The action of the next button is cancelled.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is allowed to change the entered CAN.
 
-** Related tasks **
-[MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
-[MOB-39](https://tvp-mobile-authentication.atlassian.net/browse/MOB-39)
-[MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
+# ** Related tasks **
+* [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
+* [MOB-39](https://tvp-mobile-authentication.atlassian.net/browse/MOB-39)
+* [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
 
 
 # **Use Case #2**  
@@ -42,9 +42,9 @@ User
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The action triggered by the next button is cancelled.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is allowed to change the entered PIN 1.
 
-** Related tasks **
-[MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
-[MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
+# ** Related tasks **
+* [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
+* [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
 
 
 # **Use Case #3**  
@@ -65,9 +65,9 @@ User
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The action triggered by the next button is cancelled.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is allowed to change the entered PIN 2.  
 
-** Related tasks **
-[MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
-[MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
+# ** Related tasks **
+* [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
+* [MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
 
 # **Use Case #4**  
 **Use Case Title:**  
@@ -86,10 +86,10 @@ User
 **Extensions:**  
 None  
 
-** Related tasks **
-[MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
-[MOB-38](https://tvp-mobile-authentication.atlassian.net/browse/MOB-38)
-[MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
+# ** Related tasks **
+* [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
+* [MOB-38](https://tvp-mobile-authentication.atlassian.net/browse/MOB-38)
+* [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
 
 # **Use Case #5**  
 **Use Case Title:**  
@@ -119,13 +119,13 @@ User
 &nbsp;&nbsp;&nbsp;&nbsp;5b. The ID card is moved away from the smartphone NFC range before the information exchange between the smartphone and the ID card is completed.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application notifies the user that the connection to the ID card was lost and the user is returned to the home screen.  
 
-** Related tasks **
-[MOB-10](https://tvp-mobile-authentication.atlassian.net/browse/MOB-10)
-[MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
-[MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
-[MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
-[MOB-39](https://tvp-mobile-authentication.atlassian.net/browse/MOB-39)
-[MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
+# ** Related tasks **
+* [MOB-10](https://tvp-mobile-authentication.atlassian.net/browse/MOB-10)
+* [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
+* [MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
+* [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
+* [MOB-39](https://tvp-mobile-authentication.atlassian.net/browse/MOB-39)
+* [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
 
 # **Use Case #6**  
 **Use Case Title:**  
@@ -155,10 +155,10 @@ User
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is notified that the PIN 1 entered was not valid and the authentication process is cancelled.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c. The biometric authentication mode is automatically turned off by the application in the settings menu until a new PIN 1 is saved to this feature in order to avoid future use of this feature with an invalid PIN 1.  
 
-** Related tasks **
-[MOB-28](https://tvp-mobile-authentication.atlassian.net/browse/MOB-28)
-[MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
-[MOB-38](https://tvp-mobile-authentication.atlassian.net/browse/MOB-38)
+# ** Related tasks **
+* [MOB-28](https://tvp-mobile-authentication.atlassian.net/browse/MOB-28)
+* [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
+* [MOB-38](https://tvp-mobile-authentication.atlassian.net/browse/MOB-38)
 
 # **Use Case #7**  
 **Use Case Title:**  
@@ -177,8 +177,8 @@ The authentication application
 &nbsp;&nbsp;&nbsp;&nbsp;3. The authentication application fails to close itself automatically.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The user closes the application manually.  
 
-** Related tasks **
-[MOB-27](https://tvp-mobile-authentication.atlassian.net/browse/MOB-27)
+# ** Related tasks **
+* [MOB-27](https://tvp-mobile-authentication.atlassian.net/browse/MOB-27)
 
 
 # **Use Case #8**  
@@ -219,13 +219,13 @@ User
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is notified that the provided PIN 1 was not correct.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c. The authentication process is canceled and the user is directed back to the website without a result.  
 
-** Related tasks **
-[MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
-[MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
-[MOB-21](https://tvp-mobile-authentication.atlassian.net/browse/MOB-21)
-[MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
-[MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
-[MOB-42](https://tvp-mobile-authentication.atlassian.net/browse/MOB-42)
+# ** Related tasks **
+* [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
+* [MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
+* [MOB-21](https://tvp-mobile-authentication.atlassian.net/browse/MOB-21)
+* [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
+* [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
+* [MOB-42](https://tvp-mobile-authentication.atlassian.net/browse/MOB-42)
 
 # **Use Case #9**  
 **Use Case Title:**  
@@ -261,14 +261,14 @@ User
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to retrieve information from the ID card.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The process is canceled and the user is returned to the website without a result.  
 
-** Related tasks **
-[MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
-[MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
-[MOB-22](https://tvp-mobile-authentication.atlassian.net/browse/MOB-22)
-[MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
-[MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
-[MOB-42](https://tvp-mobile-authentication.atlassian.net/browse/MOB-42)
-[MOB-45](https://tvp-mobile-authentication.atlassian.net/browse/MOB-45)
+# ** Related tasks **
+* [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
+* [MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
+* [MOB-22](https://tvp-mobile-authentication.atlassian.net/browse/MOB-22)
+* [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
+* [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
+* [MOB-42](https://tvp-mobile-authentication.atlassian.net/browse/MOB-42)
+* [MOB-45](https://tvp-mobile-authentication.atlassian.net/browse/MOB-45)
 
 # **Use Case #10**  
 **Use Case Title:**  
@@ -309,13 +309,13 @@ User
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is notified that the provided PIN 1 was not correct.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c. The authentication process is canceled and the user is returned to the initial application without a result.  
 
-** Related tasks **
-[MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
-[MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
-[MOB-21](https://tvp-mobile-authentication.atlassian.net/browse/MOB-21)
-[MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
-[MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
-[MOB-41](https://tvp-mobile-authentication.atlassian.net/browse/MOB-41)
+# ** Related tasks **
+* [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
+* [MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
+* [MOB-21](https://tvp-mobile-authentication.atlassian.net/browse/MOB-21)
+* [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
+* [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
+* [MOB-41](https://tvp-mobile-authentication.atlassian.net/browse/MOB-41)
 
 # **Use Case #11**  
 **Use Case Title:**  
@@ -351,10 +351,10 @@ User
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to retrieve information from the ID card.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The process is canceled and the user is returned to the initial application without a result.  
 
-** Related tasks **
-[MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
-[MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
-[MOB-22](https://tvp-mobile-authentication.atlassian.net/browse/MOB-22)
-[MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
-[MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
-[MOB-41](https://tvp-mobile-authentication.atlassian.net/browse/MOB-41)
+# ** Related tasks **
+* [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
+* [MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
+* [MOB-22](https://tvp-mobile-authentication.atlassian.net/browse/MOB-22)
+* [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
+* [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
+* [MOB-41](https://tvp-mobile-authentication.atlassian.net/browse/MOB-41)
