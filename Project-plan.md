@@ -59,6 +59,7 @@ There is one task out of 15 with a time estimate over 16 hours (MOB-15) (<10%). 
 ### Tasks for Sprint 3: 
 1. [MOB-21](https://tvp-mobile-authentication.atlassian.net/browse/MOB-21) Generate authentication JWT token with the information taken from the ID card (continued from Sprint 2)
 1. [MOB-13](https://tvp-mobile-authentication.atlassian.net/browse/MOB-13) Create a view for asking PIN 2 from the user (moved from Sprint 2, as the functionality wasn't needed yet)
+1. [MOB-24](https://tvp-mobile-authentication.atlassian.net/browse/MOB-24) Implement notifications to the user (moved to Sprint 3 from Sprint 2, as it wasn't completed yet)
 1. [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37) Implement the option to switch between Estonian and English  
 1. [MOB-38](https://tvp-mobile-authentication.atlassian.net/browse/MOB-38) Implement a settings menu for the application  
 1. [MOB-39](https://tvp-mobile-authentication.atlassian.net/browse/MOB-39) Implement CAN (Card Authentication Number) saving to the phone  
