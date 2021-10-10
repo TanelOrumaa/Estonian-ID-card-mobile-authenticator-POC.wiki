@@ -1,4 +1,3 @@
-_NB! Since 08.10 some Jira tasks might point to the wrong user stories because the user stories are updated and changed as part of the iteration 2 work process. These issues will be fixed before iteration 2 ends._  
 # **Functional Requirements**
 ## _Feature - authentication app user experience_
 ### USF1 
