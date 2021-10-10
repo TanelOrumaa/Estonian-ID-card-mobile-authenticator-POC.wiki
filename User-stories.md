@@ -44,6 +44,7 @@ As a user, I want to use the authentication app for authenticating myself in a m
 As a user, I want to use the authentication app to give a signature in a mobile app with an Estonian ID card, so that I can verify that the functionality works on the test app.
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
 * [MOB-18](https://tvp-mobile-authentication.atlassian.net/browse/MOB-18)
+* [MOB-41](https://tvp-mobile-authentication.atlassian.net/browse/MOB-41)
 
 ## _Feature - other_
 ### USF9
