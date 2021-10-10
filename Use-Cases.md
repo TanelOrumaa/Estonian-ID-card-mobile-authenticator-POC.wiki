@@ -228,6 +228,8 @@ User
 * [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
 * [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
 * [MOB-42](https://tvp-mobile-authentication.atlassian.net/browse/MOB-42)
+* [MOB-43](https://tvp-mobile-authentication.atlassian.net/browse/MOB-43)
+* [MOB-44](https://tvp-mobile-authentication.atlassian.net/browse/MOB-44)
 
 # **Use Case #9**  
 **Use Case Title:**  
@@ -272,6 +274,8 @@ User
 * [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
 * [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
 * [MOB-42](https://tvp-mobile-authentication.atlassian.net/browse/MOB-42)
+* [MOB-43](https://tvp-mobile-authentication.atlassian.net/browse/MOB-43)
+* [MOB-44](https://tvp-mobile-authentication.atlassian.net/browse/MOB-44)
 * [MOB-45](https://tvp-mobile-authentication.atlassian.net/browse/MOB-45)
 
 # **Use Case #10**  
@@ -322,6 +326,8 @@ User
 * [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
 * [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
 * [MOB-41](https://tvp-mobile-authentication.atlassian.net/browse/MOB-41)
+* [MOB-43](https://tvp-mobile-authentication.atlassian.net/browse/MOB-43)
+* [MOB-44](https://tvp-mobile-authentication.atlassian.net/browse/MOB-44)
 
 # **Use Case #11**  
 **Use Case Title:**  
@@ -366,3 +372,5 @@ User
 * [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
 * [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
 * [MOB-41](https://tvp-mobile-authentication.atlassian.net/browse/MOB-41)
+* [MOB-43](https://tvp-mobile-authentication.atlassian.net/browse/MOB-43)
+* [MOB-44](https://tvp-mobile-authentication.atlassian.net/browse/MOB-44)
