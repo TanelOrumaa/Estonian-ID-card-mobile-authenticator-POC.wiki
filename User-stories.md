@@ -53,7 +53,6 @@ As a user, I want to use the authentication app to give a signature in a mobile 
 As a user, I want the application to be able to save my ID card CAN number, so that I do not have to enter it again every time I use the application as the CAN of the ID card never changes.
 * [MOB-38](https://tvp-mobile-authentication.atlassian.net/browse/MOB-38)
 * [MOB-39](https://tvp-mobile-authentication.atlassian.net/browse/MOB-39)
-* [MOB-40](https://tvp-mobile-authentication.atlassian.net/browse/MOB-40)
 
 ### USF10
 As a user, I want the application to display public information about my ID card, so that I can verify whether the application reads my ID card correctly.
