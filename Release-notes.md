@@ -11,7 +11,8 @@ The first option is to open the MobileAuthApp folder of the project on the Andro
 
 More information about using real devices with Android studio: https://developer.android.com/studio/run/device  
 
-The second and more reliable option is to get the .apk that is generated under the Artifacts of GitHub Actions when the project is built. Download the .apk file and move it to the smartphone and install it (phone permissions might have to be changed because it is not installed through Google Play). After the application has been installed it should open as any other application. 
+The second and more reliable option is to get the .apk that is generated under the Artifacts of GitHub Actions when the project is built. Download the .apk file and move it to the smartphone and install it (phone permissions might have to be changed because it is not installed through Google Play). After the application has been installed it should open as any other application.
+APK for iteration 2 release can be downloaded from here: https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/actions/runs/1326585501
 
 More info about installing third party applications on the Android phones: https://www.androidauthority.com/how-to-install-apks-31494/  
 
@@ -37,4 +38,5 @@ _NB! Currently the application does not throw a specific error message when the 
 1. Click "Edasi" to proceed.
 1. The application now displays full name and the national identification number of the ID card holder.
 1. Click "Unusta" to make the application forget the data and to go the beginning.
+
 
