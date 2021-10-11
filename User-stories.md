@@ -55,6 +55,7 @@ As a user, I want to use the authentication app for authenticating myself on a w
 * [MOB-42](https://tvp-mobile-authentication.atlassian.net/browse/MOB-42)
 * [MOB-43](https://tvp-mobile-authentication.atlassian.net/browse/MOB-43)
 * [MOB-48](https://tvp-mobile-authentication.atlassian.net/browse/MOB-48)
+* [MOB-52](https://tvp-mobile-authentication.atlassian.net/browse/MOB-52)
 
 **Relevant mockups**
 * [Asking for PIN 1 (also above at USF2)](https://i.imgur.com/Z5DIeiO.png)
@@ -70,6 +71,7 @@ As a user, I want to use the authentication app to give a signature while on a w
 * [MOB-43](https://tvp-mobile-authentication.atlassian.net/browse/MOB-43)
 * [MOB-46](https://tvp-mobile-authentication.atlassian.net/browse/MOB-46)
 * [MOB-50](https://tvp-mobile-authentication.atlassian.net/browse/MOB-50)
+* [MOB-52](https://tvp-mobile-authentication.atlassian.net/browse/MOB-52)
 
 **Relevant mockups**
 * [Asking for PIN 2 (also above at USF2)](https://i.imgur.com/tXmu1P0.png)
@@ -85,6 +87,7 @@ As a user, I want to use the authentication app for authenticating myself in a m
 * [MOB-41](https://tvp-mobile-authentication.atlassian.net/browse/MOB-41)
 * [MOB-44](https://tvp-mobile-authentication.atlassian.net/browse/MOB-44)
 * [MOB-48](https://tvp-mobile-authentication.atlassian.net/browse/MOB-48)
+* [MOB-52](https://tvp-mobile-authentication.atlassian.net/browse/MOB-52)
 
 **Relevant mockups**
 * [Asking for PIN 1 (also above at USF2)](https://i.imgur.com/Z5DIeiO.png)
@@ -99,6 +102,7 @@ As a user, I want to use the authentication app to give a signature in a mobile 
 * [MOB-41](https://tvp-mobile-authentication.atlassian.net/browse/MOB-41)
 * [MOB-44](https://tvp-mobile-authentication.atlassian.net/browse/MOB-44)
 * [MOB-50](https://tvp-mobile-authentication.atlassian.net/browse/MOB-50)
+* [MOB-52](https://tvp-mobile-authentication.atlassian.net/browse/MOB-52)
 
 **Relevant mockups**
 * [Asking for PIN 2 (also above at USF2)](https://i.imgur.com/tXmu1P0.png)
