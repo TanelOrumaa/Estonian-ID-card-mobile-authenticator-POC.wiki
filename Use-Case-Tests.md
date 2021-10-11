@@ -15,6 +15,7 @@ ___
 1. The user starts the process to read information from the ID card.  
 2. The user enters the valid CAN.  
 3. The user puts the ID card against the smartphone.  
+4. The user clicks to see the results.
 
 **Expected results:**  
 &nbsp;&nbsp;&nbsp;&nbsp;The system notifies that the data has been retrieved from the card.  
