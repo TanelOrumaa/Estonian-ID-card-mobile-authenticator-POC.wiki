@@ -169,6 +169,7 @@ As a developer, I want the app to have detailed documentation so that I can use 
 **Relevant tasks**
 * [MOB-7](https://tvp-mobile-authentication.atlassian.net/browse/MOB-7)
 * [MOB-8](https://tvp-mobile-authentication.atlassian.net/browse/MOB-8)
+* [MOB-54](https://tvp-mobile-authentication.atlassian.net/browse/MOB-54)
 
 ### USN6
 As a developer, I want the source code of the mobile application to have comments, so that I can understand the code.
