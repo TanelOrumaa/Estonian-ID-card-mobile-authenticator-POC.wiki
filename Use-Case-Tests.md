@@ -38,6 +38,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;The system notifies the user that the CAN was invalid.  
 &nbsp;&nbsp;&nbsp;&nbsp;The user is returned to the application’s home screen.  
 ___
+_Currently not working! More details in release notes._  
 **ID card removed from the smartphone before allowed:**  
 &nbsp;&nbsp;&nbsp;&nbsp;2. ...  
 &nbsp;&nbsp;&nbsp;&nbsp;3. The user puts the ID card against the smartphone and removes it immediately.  
