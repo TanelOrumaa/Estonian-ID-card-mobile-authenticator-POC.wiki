@@ -218,11 +218,11 @@ User
 &emsp;7b. The CAN provided by the user did not match the CAN of the ID card.  
 &emsp;&emsp;a. The application fails to establish a secure connection with the ID card via the NFC.  
 &emsp;&emsp;b. The user is notified that the CAN provided was incorrect.  
-&emsp;&emsp;c. The authentication process is cancelled and the user is directed back to the website without a result.  
+&emsp;&emsp;c. The authentication process is cancelled and the user is directed back to the website along with a corresponding response.  
 &emsp;7c. The PIN1 provided by the user is not valid.  
 &emsp;&emsp;a. The application fails to retrieve information protected by PIN1 from the ID card.  
 &emsp;&emsp;b. The user is notified that the provided PIN1 was not correct.  
-&emsp;&emsp;c. The authentication process is canceled and the user is directed back to the website without a result.  
+&emsp;&emsp;c. The authentication process is canceled and the user is directed back to the website along with a corresponding response.  
 
 **Related tasks**
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
@@ -261,18 +261,18 @@ User
 **Extensions:**  
 &emsp;2. The authentication application is not found.  
 &emsp;&emsp;a. The website informs the user that the process of giving a signature has failed.  
-&emsp;6. The user fails to put the ID card against the smartphone in the 90 second time window.  
+&emsp;4. The user fails to put the ID card against the smartphone in the 90 second time window.  
 &emsp;&emsp;a. The authentication process is cancelled.  
-&emsp;&emsp;b. The user is directed back to the website without a result.  
+&emsp;&emsp;b. The user is directed back to the website along with a corresponding response.  
 &emsp;7a. The CAN provided by the user does not match the CAN of the ID card.  
 &emsp;&emsp;a. The application fails to establish a secure connection with an ID card.  
-&emsp;&emsp;b. The process is canceled and the user is returned to the website without a result.  
+&emsp;&emsp;b. The process is canceled and the user is returned to the website along with a corresponding response.  
 &emsp;7b. The PIN2 provided by the user is not valid.  
 &emsp;&emsp;a. The application fails to retrieve necessary information from the ID card.  
-&emsp;&emsp;b. The process is canceled and the user is returned to the website without a result.  
+&emsp;&emsp;b. The process is canceled and the user is returned to the website along with a corresponding response.  
 &emsp;7c. The NFC connection between the ID card and the smartphone is lost during the communication.  
 &emsp;&emsp;a. The application fails to retrieve information from the ID card.  
-&emsp;&emsp;b. The process is canceled and the user is returned to the website without a result.  
+&emsp;&emsp;b. The process is canceled and the user is returned to the website along with a corresponding response.  
 
 **Related tasks**
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
@@ -316,18 +316,18 @@ User
 &emsp;&emsp;a. The target application informs the user that the authentication process has failed.  
 &emsp;7. The user fails to put the ID card against the smartphone in the 90 second time window.  
 &emsp;&emsp;a. The authentication process is canceled.  
-&emsp;&emsp;b. The user is returned to the initial application without a result.  
+&emsp;&emsp;b. The user is returned to the initial application along with a corresponding response.  
 &emsp;8a. The connection between the smartphone and the ID card is lost.  
 &emsp;&emsp;a. The authentication application cancels the authentication process.  
-&emsp;&emsp;b. The user is returned to the initial application that started without a result.  
+&emsp;&emsp;b. The user is returned to the initial application that started along with a corresponding response.  
 &emsp;8b. The CAN provided by the user does not match the CAN of the ID card.  
 &emsp;&emsp;a. The application fails to establish a secure connection with the ID card via the NFC.  
 &emsp;&emsp;b. The user is notified that the CAN provided was incorrect.  
-&emsp;&emsp;c. The authentication process is canceled and the user is directed back to the initial application without a result.  
+&emsp;&emsp;c. The authentication process is canceled and the user is directed back to the initial application along with a corresponding response.  
 &emsp;8c. The PIN1 provided by the user is not valid.  
 &emsp;&emsp;a. The application fails to retrieve information protected by PIN1 from the ID card.  
 &emsp;&emsp;b. The user is notified that the provided PIN1 was not correct.  
-&emsp;&emsp;c. The authentication process is canceled and the user is returned to the initial application without a result.  
+&emsp;&emsp;c. The authentication process is canceled and the user is returned to the initial application along with a corresponding response.  
 
 **Related tasks**
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
@@ -366,13 +366,17 @@ User
 &emsp;&emsp;a. The initial application informs the user that the process of giving a signature has failed.  
 &emsp;6. The user fails to put the ID card against the smart phone in the provided 90 second time window.  
 &emsp;&emsp;a. The signature process is cancelled.  
-&emsp;&emsp;b. The user is returned to the initial application without a result.   
-&emsp;7a. The PIN2 provided by the user is not valid.  
+&emsp;&emsp;b. The user is returned to the initial application along with a corresponding response.   
+&emsp;7a. The CAN provided by the user does not match the CAN of the ID card.  
+&emsp;&emsp;a. The application fails to establish a secure connection with the ID card via NFC.  
+&emsp;&emsp;b. The user is notified that the CAN provided was incorrect.  
+&emsp;7b. The PIN2 provided by the user is not valid.  
 &emsp;&emsp;a. The application fails to retrieve necessary information from the ID card.  
-&emsp;&emsp;b. The process is canceled and the user is returned to the initial application without a result.  
-&emsp;7b. The NFC connection between the ID card and the smartphone is lost during the communication.  
+&emsp;&emsp;b. The process is canceled and the user is returned to the initial application along with a corresponding response.  
+&emsp;&emsp;c. The authentication process is canceled and the user is directed back to the initial application along with a corresponding response.  
+&emsp;7c. The NFC connection between the ID card and the smartphone is lost during the communication.  
 &emsp;&emsp;a. The application fails to retrieve information from the ID card.  
-&emsp;&emsp;b. The process is canceled and the user is returned to the initial application without a result.  
+&emsp;&emsp;b. The process is canceled and the user is returned to the initial application along with a corresponding response.  
 
 **Related tasks**
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
