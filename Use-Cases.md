@@ -14,9 +14,9 @@ User
 3. The system checks the length of the entered CAN to make sure that its length equals 6.  
 
 **Extensions:**  
-&nbsp;&nbsp;&nbsp;&nbsp;3. The length of the CAN entered by the user is not 6.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The action of the next button is cancelled.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is allowed to change the entered CAN.
+&emsp;3. The length of the CAN entered by the user is not 6.  
+&emsp;&emsp;a. The action of the next button is cancelled.  
+&emsp;&emsp;b. The user is allowed to change the entered CAN.
 
 **Related tasks**
 * [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
@@ -26,21 +26,21 @@ User
 
 # **Use Case #2**  
 **Use Case Title:**  
-Entering PIN 1 of the ID card  
+Entering PIN1 of the ID card  
 **Preconditions:**  
 The authentication application is running on the phone.  
-The UI layout that asks the user for PIN 1 input is active.  
+The UI layout that asks the user for PIN1 input is active.  
 **Primary actor:**  
 User  
 **Main success scenario:**  
-1. The application asks the user to insert a valid PIN 1.
-2. The user enters PIN 1 into the allocated input field and then clicks on the “next” button.
-3. The system checks the length of the entered PIN 1 to make sure that its length is an integer in the range [4, 12].  
+1. The application asks the user to insert a valid PIN1.
+2. The user enters PIN1 into the allocated input field and then clicks on the “next” button.
+3. The system checks the length of the entered PIN1 to make sure that its length is an integer in the range [4, 12].  
 
 **Extensions:**  
-&nbsp;&nbsp;&nbsp;&nbsp;3. The length of the PIN 1 that the user entered in the input field is not an integer in the range [4, 12].  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The action triggered by the next button is cancelled.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is allowed to change the entered PIN 1.
+&emsp;3. The length of the PIN1 that the user entered in the input field is not an integer in the range [4, 12].  
+&emsp;&emsp;a. The action triggered by the next button is cancelled.  
+&emsp;&emsp;b. The user is allowed to change the entered PIN1.
 
 **Related tasks**
 * [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
@@ -49,21 +49,21 @@ User
 
 # **Use Case #3**  
 **Use Case Title:**  
-Entering PIN 2 of the ID card  
+Entering PIN2 of the ID card  
 **Preconditions:**  
 The authentication application is running on the phone.  
-The UI layout that asks the user for PIN 2 input is active.  
+The UI layout that asks the user for PIN2 input is active.  
 **Primary actor:**  
 User  
 **Main success scenario:**  
-1. The application asks the user to insert a valid PIN 2.  
-2. The user enters PIN 2 into the allocated input field and then clicks on the “next” button.  
-3. The system checks the length of the entered PIN 2 to make sure that its length is an integer in the range [5, 12].  
+1. The application asks the user to insert a valid PIN2.  
+2. The user enters PIN2 into the allocated input field and then clicks on the “next” button.  
+3. The system checks the length of the entered PIN2 to make sure that its length is an integer in the range [5, 12].  
 
 **Extensions:**  
-&nbsp;&nbsp;&nbsp;&nbsp;3. The length of the PIN 2 that the user entered in the input field is not an integer in the range [5, 12].  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The action triggered by the next button is cancelled.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is allowed to change the entered PIN 2.  
+&emsp;3. The length of the PIN2 that the user entered in the input field is not an integer in the range [5, 12].  
+&emsp;&emsp;a. The action triggered by the next button is cancelled.  
+&emsp;&emsp;b. The user is allowed to change the entered PIN2.  
 
 **Related tasks**
 * [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
@@ -113,13 +113,13 @@ User
 8. The application displays the retrieved information to the user in a formatted way.  
 
 **Extensions:**  
-&nbsp;&nbsp;&nbsp;&nbsp;4. The user fails to put the ID card against the smartphone in the 90 second time window.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The process is cancelled and the user is returned to the home screen of the application.  
-&nbsp;&nbsp;&nbsp;&nbsp;5a. The CAN provided by the user does not match the CAN on the ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to establish a secure connection with the ID card over the NFC connection.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The application notifies the user that the CAN provided was not valid and the user is returned to the home screen.  
-&nbsp;&nbsp;&nbsp;&nbsp;5b. The ID card is moved away from the smartphone NFC range before the information exchange between the smartphone and the ID card is completed.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application notifies the user that the connection to the ID card was lost and the user is returned to the home screen.  
+&emsp;4. The user fails to put the ID card against the smartphone in the 90 second time window.  
+&emsp;&emsp;a. The process is cancelled and the user is returned to the home screen of the application.  
+&emsp;5a. The CAN provided by the user does not match the CAN on the ID card.  
+&emsp;&emsp;a. The application fails to establish a secure connection with the ID card over the NFC connection.  
+&emsp;&emsp;b. The application notifies the user that the CAN provided was not valid and the user is returned to the home screen.  
+&emsp;5b. The ID card is moved away from the smartphone NFC range before the information exchange between the smartphone and the ID card is completed.  
+&emsp;&emsp;a. The application notifies the user that the connection to the ID card was lost and the user is returned to the home screen.  
 
 **Related tasks**
 * [MOB-10](https://tvp-mobile-authentication.atlassian.net/browse/MOB-10)
@@ -133,31 +133,31 @@ User
 
 # **Use Case #6**  
 **Use Case Title:**  
-Using biometric authentication to enter PIN 1 during the authentication process  
-_NB! Biometric authentication does not replace the need to use PIN 1 for the authentication process, but it is a convenience feature that makes entering PIN 1 faster as it is done automatically when fingerprint is used, thus saving the user a few seconds of time each time they use the application for authentication._  
+Using biometric authentication to enter PIN1 during the authentication process  
+_NB! Biometric authentication does not replace the need to use PIN1 for the authentication process, but it is a convenience feature that makes entering PIN1 faster as it is done automatically when fingerprint is used, thus saving the user a few seconds of time each time they use the application for authentication._  
 **Preconditions:**  
 The user’s phone has a fingerprint sensor.  
 The user has given the application permissions to use this feature.  
 The user has enabled biometric authentication in the application’s settings menu before the start of the authentication process.  
-The user has saved a valid PIN 1 to the biometric authentication method.  
+The user has saved a valid PIN1 to the biometric authentication method.  
 **Primary actor:**  
 User  
 **Main success scenario:**  
-1. The user is shown a biometric authentication dialog that asks the user to touch a fingerprint sensor on the smartphone when PIN 1 is needed during the authentication process.  
+1. The user is shown a biometric authentication dialog that asks the user to touch a fingerprint sensor on the smartphone when PIN1 is needed during the authentication process.  
 2. The user touches a fingerprint sensor on the smartphone.  
-3. The fingerprint is detected and the application enters PIN 1 for the user automatically.  
+3. The fingerprint is detected and the application enters PIN1 for the user automatically.  
 
 **Extensions:**  
-&nbsp;&nbsp;&nbsp;&nbsp;1. The system is unable to access the smartphone's biometric authentication functionality.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application notifies the user that biometric authentication is currently unavailable.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is asked to enter PIN 1 manually (includes Use Case #2).  
-&nbsp;&nbsp;&nbsp;&nbsp;2. The biometric authentication functionality does not accept the fingerprint provided by the user.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application notifies the user that biometric authentication has failed because the provided fingerprint does not match the expected fingerprint.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is asked to enter PIN 1 manually (includes Use Case #2).  
-&nbsp;&nbsp;&nbsp;&nbsp;3. The PIN 1 saved to the biometric authentication method is not valid.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The system is not able to retrieve information from the ID card with an invalid PIN 1.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is notified that the PIN 1 entered was not valid and the authentication process is cancelled.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c. The biometric authentication mode is automatically turned off by the application in the settings menu until a new PIN 1 is saved to this feature in order to avoid future use of this feature with an invalid PIN 1.  
+&emsp;1. The system is unable to access the smartphone's biometric authentication functionality.  
+&emsp;&emsp;a. The application notifies the user that biometric authentication is currently unavailable.  
+&emsp;&emsp;b. The user is asked to enter PIN1 manually (includes Use Case #2).  
+&emsp;2. The biometric authentication functionality does not accept the fingerprint provided by the user.  
+&emsp;&emsp;a. The application notifies the user that biometric authentication has failed because the provided fingerprint does not match the expected fingerprint.  
+&emsp;&emsp;b. The user is asked to enter PIN1 manually (includes Use Case #2).  
+&emsp;3. The PIN1 saved to the biometric authentication method is not valid.  
+&emsp;&emsp;a. The system is not able to retrieve information from the ID card with an invalid PIN1.  
+&emsp;&emsp;b. The user is notified that the PIN1 entered was not valid and the authentication process is cancelled.  
+&emsp;&emsp;c. The biometric authentication mode is automatically turned off by the application in the settings menu until a new PIN1 is saved to this feature in order to avoid future use of this feature with an invalid PIN1.  
 
 **Related tasks**
 * [MOB-28](https://tvp-mobile-authentication.atlassian.net/browse/MOB-28)
@@ -174,13 +174,13 @@ The information has already been retrieved from the ID card.
 **Primary actor:**  
 The authentication application  
 **Main success scenario:**  
-1. The information that has been retrieved from the ID card is used to create a  JWT.  
+1. The information that has been retrieved from the ID card is used to create a JWT.  
 2. The application sends the JWT to a mobile application or a website that started the authentication application with an intent at the beginning.  
 3. The authentication application closes itself.  
 
 **Extensions:**  
-&nbsp;&nbsp;&nbsp;&nbsp;3. The authentication application fails to close itself automatically.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The user closes the application manually.  
+&emsp;3. The authentication application fails to close itself automatically.  
+&emsp;&emsp;a. The user closes the application manually.  
 
 **Related tasks**
 * [MOB-27](https://tvp-mobile-authentication.atlassian.net/browse/MOB-27)
@@ -192,38 +192,37 @@ The authentication application
 Using the authentication application to log into a website  
 **Preconditions:**  
 The user has the authentication application installed on the mobile phone.  
-The NFC technology is enabled on the user’s smartphone and the user has given the authentication application the permission to use the NFC adapter.  
-The user has a valid ID card with NFC interface.  
-The website login process supports the authentication application.  
+NFC technology is enabled on the user’s smartphone and the user has given the authentication application the permission to use the NFC adapter.  
+The user has a valid ID card with an NFC interface.  
+A website that supports logging in with the authentication application is active in the device’s web browser.
 **Primary actor:**  
 User  
 **Main success scenario:**  
-1. The user has a website that supports logging in with the authentication application open on the smartphone’s mobile browser.  
-2. The user selects the authentication application option as a method for logging in.  
-3. The website starts the authentication application with an intent.  
-4. The authentication application asks the user to enter the CAN of the ID card (includes Use Case #1) if it is not saved to the application.  
-5. The authentication application asks the user to enter the PIN 1 of the ID card (includes Use Case #3).  
-6. The authentication application asks the user to put the ID card against the smartphone in the 90 second time window.  
-7. The user puts the ID card against the smartphone.  
-8. The authentication application uses the provided CAN to establish a secure connection (PACE) with an ID card and PIN 1 to retrieve protected information from the ID Card.  
-9. The information retrieved from the ID card is used to generate a JWT that is delivered to the website that started the authentication application in step 1.  
+1. The user selects the authentication application option as a method for logging in.  
+2. The website starts the authentication application with an intent.  
+3. The authentication application asks the user to enter the CAN of the ID card (includes Use Case #1) if it is not saved to the application.  
+4. The authentication application asks the user to enter the PIN1 of the ID card (includes Use Case #3).  
+5. The authentication application asks the user to put the ID card against the smartphone in the 90 second time window.  
+6. The user puts the ID card against the smartphone.  
+7. The authentication application uses the provided CAN to establish a secure connection (PACE) with an ID card and PIN1 to retrieve protected information from the ID Card.  
+8. The information retrieved from the ID card is used to generate a JWT that is delivered to the website that started the authentication application in step 1.  
 
 **Extensions:**  
-&nbsp;&nbsp;&nbsp;&nbsp;3. The authentication application is not found.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The website informs the user that the login process failed as the application could not be found.  
-&nbsp;&nbsp;&nbsp;&nbsp;7. The user fails to put the ID card against the smartphone in the 90 second time window.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application cancels the authentication process.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is directed back to the website.  
-&nbsp;&nbsp;&nbsp;&nbsp;8a. The connection between the smartphone and the ID card is lost during the information exchange.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The authentication application cancels the authentication process and the user is directed back to the website.  
-&nbsp;&nbsp;&nbsp;&nbsp;8b. The CAN provided by the user did not match the CAN of the ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to establish a secure connection with the ID card via the NFC.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is notified that the CAN provided was incorrect.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c. The authentication process is cancelled and the user is directed back to the website without a result.  
-&nbsp;&nbsp;&nbsp;&nbsp;8c. The PIN 1 provided by the user is not valid.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to retrieve information protected by PIN 1 from the ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is notified that the provided PIN 1 was not correct.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c. The authentication process is canceled and the user is directed back to the website without a result.  
+&emsp;2. The authentication application is not found.  
+&emsp;&emsp;a. The website informs the user that the login process failed as the application could not be found.  
+&emsp;6. The user fails to put the ID card against the smartphone in the 90 second time window.  
+&emsp;&emsp;a. The application cancels the authentication process.  
+&emsp;&emsp;b. The user is directed back to the website.  
+&emsp;7a. The information exchange between the smartphone and ID card fails.  
+&emsp;&emsp;a. The authentication application cancels the authentication process and the user is directed back to the website.  
+&emsp;7b. The CAN provided by the user did not match the CAN of the ID card.  
+&emsp;&emsp;a. The application fails to establish a secure connection with the ID card via the NFC.  
+&emsp;&emsp;b. The user is notified that the CAN provided was incorrect.  
+&emsp;&emsp;c. The authentication process is cancelled and the user is directed back to the website without a result.  
+&emsp;7c. The PIN1 provided by the user is not valid.  
+&emsp;&emsp;a. The application fails to retrieve information protected by PIN1 from the ID card.  
+&emsp;&emsp;b. The user is notified that the provided PIN1 was not correct.  
+&emsp;&emsp;c. The authentication process is canceled and the user is directed back to the website without a result.  
 
 **Related tasks**
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
@@ -245,7 +244,7 @@ User
 **Use Case Title:**  
 Using the authentication application to give a signature on a website  
 **Preconditions:**  
-The user has been already authenticated to the website using the authentication application and is currently logged in.  
+The user is logged in to a website using the authentication application.  
 The website supports the signature process of the authentication application.  
 **Primary actor:**  
 User  
@@ -253,27 +252,27 @@ User
 1. The user starts a process that requires a signature on a website.  
 2. The website launches the authentication application with an intent.  
 3. The application asks the user to enter a valid CAN of the ID card (includes Use Case #1) if it is not saved to the application.  
-4. The application asks the user to enter a valid PIN 2 (includes Use Case #2).  
-5. The authentication application asks the user to put the ID card against the smartphone in the 90 second time window.  
+4. The application asks the user to enter a valid PIN2 (includes Use Case #2).  
+5. The application asks the user to put the ID card against the smartphone in the 90 second time window.  
 6. The user puts the ID card against the smartphone.  
-7. The application uses the provided CAN to establish a secure connection with an ID card using the NFC technology and then PIN 2 to retrieve protected information from the card.  
+7. The application uses the provided CAN to establish a secure connection with an ID card using the NFC technology and then PIN2 to retrieve protected information from the card.  
 8. The retrieved information is used to generate a JWT for signature that is then delivered to the website that launched the application.  
 
 **Extensions:**  
-&nbsp;&nbsp;&nbsp;&nbsp;2. The authentication application is not found.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The website informs the user that the process of giving a signature has failed.  
-&nbsp;&nbsp;&nbsp;&nbsp;6. The user fails to put the ID card against the smartphone in the 90 second time window.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The authentication process is cancelled.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is directed back to the website without a result.  
-&nbsp;&nbsp;&nbsp;&nbsp;7a. The CAN provided by the user does not match the CAN of the ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to establish a secure connection with an ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The process is canceled and the user is returned to the website without a result.  
-&nbsp;&nbsp;&nbsp;&nbsp;7b. The PIN 2 provided by the user is not valid.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to retrieve necessary information from the ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The process is canceled and the user is returned to the website without a result.  
-&nbsp;&nbsp;&nbsp;&nbsp;7c. The NFC connection between the ID card and the smartphone is lost during the communication.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to retrieve information from the ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The process is canceled and the user is returned to the website without a result.  
+&emsp;2. The authentication application is not found.  
+&emsp;&emsp;a. The website informs the user that the process of giving a signature has failed.  
+&emsp;6. The user fails to put the ID card against the smartphone in the 90 second time window.  
+&emsp;&emsp;a. The authentication process is cancelled.  
+&emsp;&emsp;b. The user is directed back to the website without a result.  
+&emsp;7a. The CAN provided by the user does not match the CAN of the ID card.  
+&emsp;&emsp;a. The application fails to establish a secure connection with an ID card.  
+&emsp;&emsp;b. The process is canceled and the user is returned to the website without a result.  
+&emsp;7b. The PIN2 provided by the user is not valid.  
+&emsp;&emsp;a. The application fails to retrieve necessary information from the ID card.  
+&emsp;&emsp;b. The process is canceled and the user is returned to the website without a result.  
+&emsp;7c. The NFC connection between the ID card and the smartphone is lost during the communication.  
+&emsp;&emsp;a. The application fails to retrieve information from the ID card.  
+&emsp;&emsp;b. The process is canceled and the user is returned to the website without a result.  
 
 **Related tasks**
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
@@ -296,8 +295,8 @@ User
 Using the authentication application to log into a mobile application running on the same smartphone.  
 **Preconditions:**  
 The user has the authentication application installed on the smartphone.  
-The NFC is enabled on the user’s smartphone and the user has given the authentication application the permission to use it.  
-The user has a valid ID card with NFC interface.  
+NFC is enabled on the user’s smartphone and the user has given the authentication application the permission to use it.  
+The user has a valid ID card with an NFC interface.  
 The target mobile application’s login process supports the authentication application.  
 **Primary actor:**  
 User  
@@ -306,29 +305,29 @@ User
 2. The user selects the authentication application as a means for logging in.  
 3. The mobile application starts the authentication application with an startActivityForResult intent.  
 4. The authentication application asks the user to enter the CAN of the ID card (includes Use Case #1) if it is not saved to the application.  
-5. The authentication application asks the user to enter the PIN 1 of the ID card (includes Use Case #2).  
+5. The authentication application asks the user to enter the PIN1 of the ID card (includes Use Case #2).  
 6. The authentication application asks the user to put the ID card against the smartphone in the 90 second time window.  
 7. The user puts the ID card against the smartphone.  
-8. The authentication application uses the provided CAN to establish a secure connection with an ID card and PIN 1 to retrieve protected information from the ID Card.  
+8. The authentication application uses the provided CAN to establish a secure connection with an ID card and PIN1 to retrieve protected information from the ID Card.  
 9. The information retrieved from the ID card is used to generate a JWT and it is returned to the initial application that started the startActivityForResult intent with an OK message.  
 
 **Extensions:**  
-&nbsp;&nbsp;&nbsp;&nbsp;3. The authentication application is not found.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The target application informs the user that the authentication process has failed.  
-&nbsp;&nbsp;&nbsp;&nbsp;7. The user fails to put the ID card against the smartphone in the 90 second time window.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The authentication process is canceled.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is returned to the initial application without a result.  
-&nbsp;&nbsp;&nbsp;&nbsp;8a. The connection between the smartphone and the ID card is lost.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The authentication application cancels the authentication process.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is returned to the initial application that started without a result.  
-&nbsp;&nbsp;&nbsp;&nbsp;8b. The CAN provided by the user does not match the CAN of the ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to establish a secure connection with the ID card via the NFC.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is notified that the CAN provided was incorrect.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c. The authentication process is canceled and the user is directed back to the initial application without a result.  
-&nbsp;&nbsp;&nbsp;&nbsp;8c. The PIN 1 provided by the user is not valid.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to retrieve information protected by PIN 1 from the ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is notified that the provided PIN 1 was not correct.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c. The authentication process is canceled and the user is returned to the initial application without a result.  
+&emsp;3. The authentication application is not found.  
+&emsp;&emsp;a. The target application informs the user that the authentication process has failed.  
+&emsp;7. The user fails to put the ID card against the smartphone in the 90 second time window.  
+&emsp;&emsp;a. The authentication process is canceled.  
+&emsp;&emsp;b. The user is returned to the initial application without a result.  
+&emsp;8a. The connection between the smartphone and the ID card is lost.  
+&emsp;&emsp;a. The authentication application cancels the authentication process.  
+&emsp;&emsp;b. The user is returned to the initial application that started without a result.  
+&emsp;8b. The CAN provided by the user does not match the CAN of the ID card.  
+&emsp;&emsp;a. The application fails to establish a secure connection with the ID card via the NFC.  
+&emsp;&emsp;b. The user is notified that the CAN provided was incorrect.  
+&emsp;&emsp;c. The authentication process is canceled and the user is directed back to the initial application without a result.  
+&emsp;8c. The PIN1 provided by the user is not valid.  
+&emsp;&emsp;a. The application fails to retrieve information protected by PIN1 from the ID card.  
+&emsp;&emsp;b. The user is notified that the provided PIN1 was not correct.  
+&emsp;&emsp;c. The authentication process is canceled and the user is returned to the initial application without a result.  
 
 **Related tasks**
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
@@ -349,7 +348,6 @@ User
 **Use Case Title:**  
 Using the authentication application to give a signature on a mobile application  
 **Preconditions:**  
-The user has been already authenticated to the mobile application using the authentication application and is currently logged in.  
 The mobile application supports the signature process of the authentication application.  
 **Primary actor:**  
 User  
@@ -357,27 +355,24 @@ User
 1. The user starts a process that requires a signature on the mobile application.  
 2. The mobile application starts the authentication application with an startActivityForResult intent.  
 3. The authentication application asks the user to enter a valid CAN of the ID card (includes Use Case #1) if it is not saved to the application.  
-4. The authentication application asks the user to enter a valid PIN 2 (includes Use Case #3).  
+4. The authentication application asks the user to enter a valid PIN2 (includes Use Case #3).  
 5. The authentication application asks the user to put the ID card against the smartphone in the 90 second time window.  
 6. The user puts the ID card against the smartphone.  
-7. The application uses the provided CAN to establish a secure connection with an ID card using the NFC technology and then PIN 2 to retrieve protected information from the card.  
+7. The application uses the provided CAN to establish a secure connection with an ID card using the NFC technology and then PIN2 to retrieve protected information from the card.  
 8. The information retrieved from the ID card is used to generate a JWT for signature and it is returned to the application that started the startActivityForResult intent with an OK message.  
 
 **Extensions:**  
-&nbsp;&nbsp;&nbsp;&nbsp;2. The authentication application is not found.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The initial application informs the user that the process of giving a signature has failed.  
-&nbsp;&nbsp;&nbsp;&nbsp;6. The user fails to put the ID card against the smart phone in the provided 90 second time window.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The signature process is cancelled.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The user is returned to the initial application without a result.  
-&nbsp;&nbsp;&nbsp;&nbsp;7a. The CAN provided by the user does not match the CAN of the ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to establish a secure connection with an ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The process is canceled and the user is returned to the initial application without a result.  
-&nbsp;&nbsp;&nbsp;&nbsp;7b. The PIN 2 provided by the user is not valid.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to retrieve necessary information from the ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The process is canceled and the user is returned to the initial application without a result.  
-&nbsp;&nbsp;&nbsp;&nbsp;7c. The NFC connection between the ID card and the smartphone is lost during the communication.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. The application fails to retrieve information from the ID card.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. The process is canceled and the user is returned to the initial application without a result.  
+&emsp;2. The authentication application is not found.  
+&emsp;&emsp;a. The initial application informs the user that the process of giving a signature has failed.  
+&emsp;6. The user fails to put the ID card against the smart phone in the provided 90 second time window.  
+&emsp;&emsp;a. The signature process is cancelled.  
+&emsp;&emsp;b. The user is returned to the initial application without a result.   
+&emsp;7a. The PIN2 provided by the user is not valid.  
+&emsp;&emsp;a. The application fails to retrieve necessary information from the ID card.  
+&emsp;&emsp;b. The process is canceled and the user is returned to the initial application without a result.  
+&emsp;7b. The NFC connection between the ID card and the smartphone is lost during the communication.  
+&emsp;&emsp;a. The application fails to retrieve information from the ID card.  
+&emsp;&emsp;b. The process is canceled and the user is returned to the initial application without a result.  
 
 **Related tasks**
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
