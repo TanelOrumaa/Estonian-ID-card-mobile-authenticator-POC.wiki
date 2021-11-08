@@ -150,9 +150,9 @@ User
 
 **Related mockups:**
 * [Asking for PIN 1](https://i.imgur.com/Z5DIeiO.png)
-* [Asking for PIN 1 when PIN 1 is inserted](https://i.imgur.com/pfz4T8V.png)
+* [Asking for PIN 1 when PIN is inserted](https://i.imgur.com/pfz4T8V.png)
 * [Asking for PIN 2](https://i.imgur.com/tXmu1P0.png)
-* [Asking for PIN 2 when PIN 2 is inserted](https://i.imgur.com/89qUmjq.png)
+* [Asking for PIN 2 when PIN is inserted](https://i.imgur.com/89qUmjq.png)
 * [When user inserts an invalid PIN](https://i.imgur.com/NDETrwz.png)
 * [When CAN hasn't been entered yet](https://i.imgur.com/5KgWrki.png)
 * [View for adding CAN](https://imgur.com/MHyr2Br)
@@ -215,9 +215,8 @@ The authentication application
 &emsp;3. The authentication application fails to close itself automatically.  
 &emsp;&emsp;a. The user closes the application manually.  
 
-**Related tasks**
-* [MOB-27](https://tvp-mobile-authentication.atlassian.net/browse/MOB-27)
-* [MOB-53](https://tvp-mobile-authentication.atlassian.net/browse/MOB-53)
+**Related tasks:**  
+[MOB-27](https://tvp-mobile-authentication.atlassian.net/browse/MOB-27), [MOB-53](https://tvp-mobile-authentication.atlassian.net/browse/MOB-53)
 
 **Related mockups:**
 * [After successful authentication workflow](https://i.imgur.com/OGEJyMl.png)
