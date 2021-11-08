@@ -18,6 +18,10 @@ The reader mode of the application now displays the document's expiration date, 
 
 The order of CAN and PIN fragments is changed in the application.
 
+### Known Bugs?
+
+When the application has been launched by the website it does not close entirely, but goes to the background, when user wants to cancel the auth process.
+
 # Iteration 2 release notes
 
 For guidance how to run the project look at [Readme](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/edit/main/README.md)
