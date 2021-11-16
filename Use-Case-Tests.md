@@ -15,38 +15,38 @@ ___
 &emsp;3. The user puts the ID card against the smartphone.
 
 **Expected results:**  
-&emsp;Personal information is retrieved from the ID card.  
-&emsp;The system notifies the user that the data has been retrieved from the ID card.  
-&emsp;The full name and the personal identification number of the card’s owner is displayed.  
+&emsp;The system retrieves personal information from the ID card.  
+&emsp;The application notifies the user that data has been retrieved from the ID card.  
+&emsp;The application displays the full name and personal identification number of the card’s owner.  
 ___
 **Extension test:** ID card not detected  
 &emsp;2. ...  
 &emsp;3. The user does not put the ID card against the phone during the next 90 seconds.
 
 **Expected results:**  
-&emsp;The system was not able to establish connection with an ID card.   
-&emsp;The system notifies that ID card was not detected.  
-&emsp;The user is back on the home screen of the application.  
+&emsp;The system is not able to establish connection with an ID card.   
+&emsp;The application notifies the user that ID card was not detected.  
+&emsp;The application returns the user to the application’s home screen.  
 ___
 **Extension test:** Invalid CAN entered  
 &emsp;1. ...  
-&emsp;2. The user enters an invalid CAN (for example 000000).  
-&emsp;3. The user puts the ID card against the smartphone.
+&emsp;2. User enters an invalid CAN (for example 000000).  
+&emsp;3. User puts the ID card against the smartphone.
 
 **Expected results:**  
 &emsp;The system is unable to retrieve information from the ID card.  
-&emsp;The system notifies the user that the CAN was invalid.  
-&emsp;The user is returned to the application’s home screen.  
+&emsp;The application notifies the user that the CAN was invalid.  
+&emsp;The application returns the user to the application’s home screen.  
 ___
-_Currently not working! More details in release notes._  
+_A corresponding error message is currently not displayed, is implemented in branch MOB-24._  
 **Extension test:** ID card removed from the smartphone before allowed  
 &emsp;2. ...  
 &emsp;3. The user puts the ID card against the smartphone and removes it immediately.
 
 **Expected results:**  
-&emsp;The connection between the ID card and smart card was lost.  
+&emsp;Connection between the ID card and device is lost.  
 &emsp;The system notifies the user that connection to the ID card was lost.  
-&emsp;The user is returned to the application’s home screen.
+&emsp;The application returns the user to the application’s home screen.
 
 # **Test Case #2**  
 **Use Case being tested:**  
@@ -61,16 +61,16 @@ ___
 &emsp;2. The user enters the valid CAN.
 
 **Expected results:**  
-&emsp;The system notifies the user that the CAN has been saved.  
-&emsp;The CAN is saved and displayed to the user.  
+&emsp;The application notifies the user that the CAN has been saved and displays it.  
+&emsp;The CAN is saved.  
 ___
 **Extension test:** Invalid CAN entered  
 &emsp;1. ...  
 &emsp;2. The user enters an invalid CAN (for example 000000).
 
 **Expected results:**  
-&emsp;The system notifies the user that the CAN was invalid.  
-&emsp;The user is returned to the application’s home screen.
+&emsp;The application notifies the user that the CAN was invalid.  
+&emsp;The application returns the user to the application’s home screen.
 
 # **Test Case #3**  
 **Use Case being tested:**    
@@ -86,20 +86,20 @@ ___
 &emsp;1. The user touches a fingerprint sensor on the device.
 
 **Expected results:**  
-&emsp;The fingerprint is detected and the application enters PIN1 for the user automatically.  
+&emsp;The system detects the fingerprint and the application enters PIN1 for the user automatically.  
 ___
 **Extension test:** Device's biometric authentication functionality is inaccessible
 
 **Expected results:**  
 &emsp;The system notifies the user that biometric authentication is currently unavailable.  
-&emsp;The user is asked to enter PIN1 manually.  
+&emsp;The application asks to enter PIN1 manually.  
 ___
 **Extension test:** Invalid fingerprint  
 &emsp;1. ...
 
 **Expected results:**  
 &emsp;The system notifies the user that biometric authentication has failed due to a non-matching fingerprint.  
-&emsp;The user is asked to enter PIN1 manually.  
+&emsp;The application asks to enter PIN1 manually.  
 ___
 **Extension test:** Invalid PIN1  
 **Initial system state:**  
@@ -108,9 +108,9 @@ The user has saved an invalid PIN1 to the biometric authentication method.
 &emsp;1. ...
 
 **Expected results:**  
-&emsp;The system notifies the user that biometric authentication has failed, because the saved PIN1 is invalid.  
-&emsp;The authentication process is cancelled.  
-&emsp;Biometric authentication mode is automatically turned off by the application in the settings until a new PIN1 is saved to this feature in order to avoid future use of this feature with an invalid PIN1.  
+&emsp;The application notifies the user that biometric authentication has failed, because the saved PIN1 is invalid.  
+&emsp;The application cancels the authentication process.  
+&emsp;The application turns off biometric authentication mode in the settings until a new PIN1 is saved to this feature in order to avoid future use of this feature with an invalid PIN1.  
 
 # **Test Case #4**  
 **Use Case being tested:**  
@@ -125,7 +125,7 @@ ___
 &emsp;1. The user does nothing.
 
 **Expected results:**  
-&emsp;The authentication application is closed.
+&emsp;The authentication application closes.
 ___
 **Extension test:** The authentication application fails to close  
 &emsp;1. ...
@@ -143,7 +143,7 @@ The PIN1 of an ID card
 A valid Estonian ID card with an NFC interface  
 **Initial system state:**  
 The user has the authentication application installed on the mobile phone.  
-NFC technology is enabled on the user’s device and the user has given the authentication application permission to use the NFC adapter.  
+NFC technology is enabled on the user’s device and user has given the authentication application permission to use the NFC adapter.  
 A website that supports logging in with the authentication application is active in the device’s web browser.
 ___
 **Main success scenario test:**  
@@ -153,14 +153,14 @@ ___
 &emsp;4. User puts the ID card against the device in the 90 second time window.
 
 **Expected results:**  
-&emsp;The authentication application is closed.  
+&emsp;The authentication application closes.  
 &emsp;The website should inform the user that it has received the necessary information.
 ___
 **Extension test:** The authentication application is not found  
 &emsp;1. ...
 
 **Expected results:**  
-&emsp;The user should be informed that the authentication app could not be found.  
+&emsp;The system should inform the user that the authentication app could not be found.  
 ___
 **Extension test:** User fails to put the ID card against the device in time  
 &emsp;3. ...  
@@ -174,7 +174,7 @@ ___
 &emsp;4. ...
 
 **Expected results:**  
-&emsp;The authentication process is cancelled and the user is directed back to the website.
+&emsp;The application cancels the authentication process and directs the user back to the website.  
 ___
 **Extension test:** Non-matching CAN  
 &emsp;1. ...  
@@ -182,8 +182,8 @@ ___
 &emsp;4. ...
 
 **Expected results:**  
-&emsp;The user is notified that the CAN provided was incorrect.  
-&emsp;The authentication process is cancelled and the user is directed back to the website.
+&emsp;The application notifies the user that the CAN provided was incorrect.  
+&emsp;The application cancels the authentication process and directs the user back to the website.  
 ___
 **Extension test:** Invalid PIN1  
 &emsp;2. ...  
@@ -191,8 +191,8 @@ ___
 &emsp;4. ...
 
 **Expected results:**  
-&emsp;The user is notified that the PIN1 provided was incorrect.  
-&emsp;The authentication process is cancelled and the user is directed back to the website.
+&emsp;The application notifies the user that the PIN1 provided was incorrect.  
+&emsp;The application cancels the authentication process and directs the user back to the website.
 
 # **Test Case #6**  
 **Use Case being tested:**  
@@ -210,14 +210,14 @@ ___
 &emsp;4. User puts the ID card against the device.
 
 **Expected results:**  
-&emsp;The authentication application is closed.  
+&emsp;The authentication application closes.  
 &emsp;The website should inform the user that it has received the necessary information.
 ___
 **Extension test:** The authentication application is not found  
 &emsp;1. ...
 
 **Expected results:**  
-&emsp;The user should be informed that the authentication app could not be found.  
+&emsp;The system should inform the user that the authentication app could not be found.  
 ___
 **Extension test:** User fails to put the ID card against the device in time  
 &emsp;3. ...  
@@ -231,7 +231,7 @@ ___
 &emsp;4. ...
 
 **Expected results:**  
-&emsp;The authentication process is cancelled and the user is directed back to the website.
+&emsp;The application cancels the authentication process and directs the user back to the website.
 ___
 **Extension test:** Invalid PIN2  
 &emsp;2. ...  
@@ -239,8 +239,8 @@ ___
 &emsp;4. ...
 
 **Expected results:**  
-&emsp;The user is notified that the PIN2 provided was incorrect.  
-&emsp;The authentication process is cancelled and the user is directed back to the website.
+&emsp;The application notifies the user that the PIN2 provided was incorrect.  
+&emsp;The application cancels the authentication process and directs the user back to the website.
 
 # **Test Case #7**  
 **Use Case being tested:**  
@@ -258,10 +258,10 @@ ___
 &emsp;1. The user selects the authentication application as a means for logging in.  
 &emsp;2. The authentication application opens and the user enters the CAN of the ID card if prompted.  
 &emsp;3. User enters PIN1 of the ID card.  
-&emsp;4. The user puts the ID card against the smartphone.
+&emsp;4. User puts the ID card against the smartphone.
 
 **Expected results:**  
-&emsp;The authentication application is closed.  
+&emsp;The authentication application closes.  
 &emsp;The requesting application should inform the user that it has received the necessary information.
 ___
 **Extension test:** The authentication application is not found  
@@ -282,7 +282,7 @@ ___
 &emsp;4. ...
 
 **Expected results:**  
-&emsp;The authentication process is cancelled and the user is directed back to the requesting application.
+&emsp;The application cancels the authentication process and directs the user back to the requesting application.
 ___
 **Extension test:** Non-matching CAN  
 &emsp;1. ...  
@@ -290,8 +290,8 @@ ___
 &emsp;4. ...
 
 **Expected results:**  
-&emsp;The user is notified that the CAN provided was incorrect.  
-&emsp;The authentication process is cancelled and the user is returned to the requesting application.
+&emsp;The application notifies the user that the CAN provided was incorrect.  
+&emsp;The application cancels the authentication process and directs the user back to the requesting application.
 ___
 **Extension test:** Invalid PIN1  
 &emsp;2. ...  
@@ -299,8 +299,8 @@ ___
 &emsp;4. ...
 
 **Expected results:**  
-&emsp;The user is notified that the PIN1 provided was incorrect.  
-&emsp;The authentication process is cancelled and the user is directed back to the requesting application.
+&emsp;The application notifies the user that the PIN1 provided was incorrect.  
+&emsp;The application cancels the authentication process and directs the user back to the requesting application.
 
 # **Test Case #8**  
 **Use Case being tested:**  
@@ -317,14 +317,14 @@ ___
 &emsp;4. User puts the ID card against the device.
 
 **Expected results:**  
-&emsp;The authentication application is closed.  
+&emsp;The authentication application closes.  
 &emsp;The requesting application should inform the user that it has received the necessary information.
 ___
 **Extension test:** The authentication application is not found  
 &emsp;1. ...
 
 **Expected results:**  
-&emsp;The user should be informed that the authentication app could not be found.  
+&emsp;The system should inform the user that the authentication app could not be found.  
 ___
 **Extension test:** User fails to put the ID card against the device in time  
 &emsp;3. ...  
@@ -332,13 +332,13 @@ ___
 
 **Expected results:**  
 &emsp;The authentication application cancels the authentication process and closes.  
-&emsp;The user is returned to the requesting application.  
+&emsp;The system returns the user to the requesting application.  
 ___
 **Extension test:** Information exchange between the device and ID card fails  
 &emsp;4. ...
 
 **Expected results:**  
-&emsp;The authentication process is cancelled and the user is directed back to the requesting application.
+&emsp;The application cancels the authentication process and directs the user back to the requesting application.
 ___
 **Extension test:** Invalid PIN2  
 &emsp;2. ...  
@@ -346,5 +346,5 @@ ___
 &emsp;4. ...
 
 **Expected results:**  
-&emsp;The user is notified that the PIN2 provided was incorrect.  
-&emsp;The authentication process is cancelled and the user is directed back to the requesting application.
+&emsp;The application notifies the user that the PIN2 provided was incorrect.  
+&emsp;The application cancels the authentication process and directs the user back to the requesting application.
