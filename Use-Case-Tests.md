@@ -1,7 +1,7 @@
 _NB! Notation info: ... in the extension test cases means that steps up to this point are same as in the main success scenario test._
 # **Test Case #1**  
 **Use Case being tested:**    
-[Use Case #5](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-5) : Displaying the public information of the ID card in the authentication application  
+[Use Case #5](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-5) : Display the public information of the ID card in the authentication application  
 **Inputs:**  
 A valid Estonian ID card with an NFC interface  
 The CAN (Card Authentication Number) of the ID card  
@@ -50,7 +50,7 @@ _A corresponding error message is currently not displayed, is implemented in bra
 
 # **Test Case #2**  
 **Use Case being tested:**  
-[Use Case #4](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-4) : Saving the CAN of the ID card on the phone  
+[Use Case #4](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-4) : Save CAN of the ID card on the phone  
 **Inputs:**  
 The CAN (Card Authentication Number) of an ID card  
 **Initial system state:**  
@@ -74,7 +74,7 @@ ___
 
 # **Test Case #3**  
 **Use Case being tested:**    
-[Use Case #6](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-6) : Using biometric authentication to enter PIN1 during the authentication process  
+[Use Case #6](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-6) : Use biometric authentication to enter PIN1 during the authentication process  
 **Inputs:**  
 A fine finger  
 **Initial system state:**  
@@ -136,7 +136,7 @@ ___
 
 # **Test Case #5**  
 **Use Case being tested:**  
-[Use Case #8](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-8) : Using the authentication application to log into a website  
+[Use Case #8](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-8) : Use the authentication application to log into a website  
 **Inputs:**  
 The CAN (Card Authentication Number) of an ID card  
 The PIN1 of an ID card  
@@ -196,7 +196,7 @@ ___
 
 # **Test Case #6**  
 **Use Case being tested:**  
-[Use Case #9](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-9) : Using the authentication application to give a signature on a website  
+[Use Case #9](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-9) : Use the authentication application to give a signature on a website  
 **Inputs:**  
 The PIN2 of an ID card  
 A valid Estonian ID card with an NFC interface  
@@ -244,7 +244,7 @@ ___
 
 # **Test Case #7**  
 **Use Case being tested:**  
-[Use Case #10](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-10) : Using the authentication application to log into an application running on the same device  
+[Use Case #10](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-10) : Use the authentication application to log into an application running on the same device  
 **Inputs:**  
 The PIN1 of an ID card  
 The CAN (Card Authentication Number) of the ID card  
@@ -304,7 +304,7 @@ ___
 
 # **Test Case #8**  
 **Use Case being tested:**  
-[Use Case #11](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-11) : Using the authentication application to provide a signature to another application  
+[Use Case #11](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-11) : Use the authentication application to provide a signature to another application  
 **Inputs:**  
 The PIN2 of an ID card  
 **Initial system state:**  
