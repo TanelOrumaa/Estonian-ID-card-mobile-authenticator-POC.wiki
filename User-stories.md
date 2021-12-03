@@ -25,12 +25,12 @@ As a user, I want the authentication app to require me to enter a valid PIN code
 * [Asking for PIN 2 when PIN is inserted](https://i.imgur.com/89qUmjq.png)
 * [When user inserts an invalid PIN](https://i.imgur.com/NDETrwz.png)
 
-### USF3
-As a user, I want the authentication app to give me the option to use biometric authentication instead of entering PIN 1, because it’s more convenient and faster.
+### ~~USF3~~
+~~As a user, I want the authentication app to give me the option to use biometric authentication instead of entering PIN 1, because it’s more convenient and faster.~~
 
-**Related tasks**
-* [MOB-28](https://tvp-mobile-authentication.atlassian.net/browse/MOB-28)
-* [MOB-38](https://tvp-mobile-authentication.atlassian.net/browse/MOB-38)
+**~~Related tasks~~**
+* [~~MOB-28~~](https://tvp-mobile-authentication.atlassian.net/browse/MOB-28)
+* [~~MOB-38~~](https://tvp-mobile-authentication.atlassian.net/browse/MOB-38)
 
 ### USF4
 As a user, I want the authentication app to automatically close after the authentication process, so that I won't have to close the app myself.
@@ -183,11 +183,11 @@ As a user, I want the mobile application to not store data about my ID card afte
 * [MOB-28](https://tvp-mobile-authentication.atlassian.net/browse/MOB-28)
 * [MOB-39](https://tvp-mobile-authentication.atlassian.net/browse/MOB-39)
 
-### USN8
-As a vision impaired user, I want to authenticate myself without being able to see the screen, so that I can also use the app.
+### ~~USN8~~
+~~As a vision impaired user, I want to authenticate myself without being able to see the screen, so that I can also use the app.~~
 
-**Relevant tasks**
-* [MOB-29](https://tvp-mobile-authentication.atlassian.net/browse/MOB-29)
+**~~Relevant tasks~~**
+* [~~MOB-29~~](https://tvp-mobile-authentication.atlassian.net/browse/MOB-29)
 
 ### USN9
 As a user, I want the authentication app to open within 10 seconds 99% of the time, so that my experience is comfortable.
