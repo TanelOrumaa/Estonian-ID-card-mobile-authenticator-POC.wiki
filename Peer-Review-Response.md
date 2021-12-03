@@ -17,4 +17,6 @@ Similarily to the UC7 there seems to be somekind of a misunderstanding here beca
 * **USN8: google talkback support**  
 This feature did not work and it will not be implemented in order to focus on the more important task at the moment.
 
+Additional: The bug that caused the application to crash while opening the settings menu from the settings menu has been fixed.
+
  
