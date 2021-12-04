@@ -66,11 +66,10 @@ ___
 ___
 **Extension test:** Invalid CAN entered  
 &emsp;1. ...  
-&emsp;2. The user enters an invalid CAN (for example 000000).
+&emsp;2. The user enters a CAN that has an invalid length (for example 00000).
 
 **Expected results:**  
-&emsp;The application notifies the user that the CAN was invalid.  
-&emsp;The application returns the user to the application’s home screen.
+&emsp;The application notifies the user that the entered CAN is invalid.  
 
 # **Test Case #3**  
 **Use Case being tested:**    
