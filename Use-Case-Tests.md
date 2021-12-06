@@ -10,35 +10,25 @@ The application’s home screen is active.
 The NFC connection is enabled on the device and the system has permission to use it.  
 ___
 **Main success scenario test:**  
-&emsp;1. The user starts the process to read information from the ID card.  
-&emsp;2. The user enters the valid CAN.  
-&emsp;3. The user puts the ID card against the smartphone.
+&emsp;1. The user saves CAN if it is not saved already.  
+&emsp;2. The user puts the ID card against the smartphone.
 
 **Expected results:**  
 &emsp;The system retrieves personal information from the ID card.  
 &emsp;The application notifies the user that data has been retrieved from the ID card.  
-&emsp;The application displays the full name and personal identification number of the card’s owner.  
+&emsp;The application displays the full name, personal identification number, gender, expiration date of the ID card and citizenship of the card holder.
 ___
-**Extension test:** ID card not detected  
-&emsp;2. ...  
-&emsp;3. The user does not put the ID card against the phone during the next 90 seconds.
 
-**Expected results:**  
-&emsp;The system is not able to establish connection with an ID card.   
-&emsp;The application notifies the user that ID card was not detected.  
-&emsp;The application returns the user to the application’s home screen.  
-___
-**Extension test:** Invalid CAN entered  
+**Extension test:** Invalid CAN used  
 &emsp;1. ...  
-&emsp;2. User enters an invalid CAN (for example 000000).  
+&emsp;2. User saves invalid CAN (for example 000000).  
 &emsp;3. User puts the ID card against the smartphone.
 
 **Expected results:**  
 &emsp;The system is unable to retrieve information from the ID card.  
-&emsp;The application notifies the user that the CAN was invalid.  
-&emsp;The application returns the user to the application’s home screen.  
-___
-_A corresponding error message is currently not displayed, is implemented in branch MOB-24._  
+&emsp;The application notifies the user that the saved CAN was invalid.  
+&emsp;The application deletes the saved CAN. 
+___ 
 **Extension test:** ID card removed from the smartphone before allowed  
 &emsp;2. ...  
 &emsp;3. The user puts the ID card against the smartphone and removes it immediately.
@@ -46,7 +36,7 @@ _A corresponding error message is currently not displayed, is implemented in bra
 **Expected results:**  
 &emsp;Connection between the ID card and device is lost.  
 &emsp;The system notifies the user that connection to the ID card was lost.  
-&emsp;The application returns the user to the application’s home screen.
+&emsp;The application allows the user to try again.
 
 # **Test Case #2**  
 **Use Case being tested:**  
@@ -64,52 +54,47 @@ ___
 &emsp;The application notifies the user that the CAN has been saved and displays it.  
 &emsp;The CAN is saved.  
 ___
-**Extension test:** Invalid CAN entered  
-&emsp;1. ...  
-&emsp;2. The user enters a CAN that has an invalid length (for example 00000).
+**No extensions**   
 
-**Expected results:**  
-&emsp;The application notifies the user that the entered CAN is invalid.  
-
-# **Test Case #3**  
-**Use Case being tested:**    
-[Use Case #6](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-6) : Use biometric authentication to enter PIN1 during the authentication process  
-**Inputs:**  
-A fine finger  
-**Initial system state:**  
-The user has enabled biometric authentication in the application’s settings.  
-The user has saved a valid PIN1 to the biometric authentication method.  
-The application has launched to authenticate the user and the user is shown a biometric authentication dialog.  
+# **~~Test Case #3~~**  
+**~~Use Case being tested:~~**    
+~~[Use Case #6](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases#use-case-6) : Use biometric authentication to enter PIN1 during the authentication process~~  
+~~**Inputs:**~~  
+~~A fine finger~~  
+~~**Initial system state:**~~  
+~~The user has enabled biometric authentication in the application’s settings.~~  
+~~The user has saved a valid PIN1 to the biometric authentication method.~~  
+~~The application has launched to authenticate the user and the user is shown a biometric authentication dialog.~~  
 ___
-**Main success scenario test:**  
-&emsp;1. The user touches a fingerprint sensor on the device.
+~~**Main success scenario test:**~~  
+~~&emsp;1. The user touches a fingerprint sensor on the device.~~
 
-**Expected results:**  
-&emsp;The system detects the fingerprint and the application enters PIN1 for the user automatically.  
+~~**Expected results:**~~  
+~~&emsp;The system detects the fingerprint and the application enters PIN1 for the user automatically.~~  
 ___
-**Extension test:** Device's biometric authentication functionality is inaccessible
+~~**Extension test:** Device's biometric authentication functionality is inaccessible~~
 
-**Expected results:**  
-&emsp;The system notifies the user that biometric authentication is currently unavailable.  
-&emsp;The application asks to enter PIN1 manually.  
+~~**Expected results:**~~  
+~~&emsp;The system notifies the user that biometric authentication is currently unavailable.~~  
+~~&emsp;The application asks to enter PIN1 manually.~~  
 ___
-**Extension test:** Invalid fingerprint  
-&emsp;1. ...
+~~**Extension test:** Invalid fingerprint~~  
+~~&emsp;1. ...~~
 
-**Expected results:**  
-&emsp;The system notifies the user that biometric authentication has failed due to a non-matching fingerprint.  
-&emsp;The application asks to enter PIN1 manually.  
+~~**Expected results:**~~  
+~~&emsp;The system notifies the user that biometric authentication has failed due to a non-matching fingerprint.~~  
+~~&emsp;The application asks to enter PIN1 manually.~~  
 ___
-**Extension test:** Invalid PIN1  
-**Initial system state:**  
-The user has saved an invalid PIN1 to the biometric authentication method.  
+~~**Extension test:** Invalid PIN1~~  
+~~**Initial system state:**~~  
+~~The user has saved an invalid PIN1 to the biometric authentication method.~~  
   
-&emsp;1. ...
+~~&emsp;1. ...~~
 
-**Expected results:**  
-&emsp;The application notifies the user that biometric authentication has failed, because the saved PIN1 is invalid.  
-&emsp;The application cancels the authentication process.  
-&emsp;The application turns off biometric authentication mode in the settings until a new PIN1 is saved to this feature in order to avoid future use of this feature with an invalid PIN1.  
+~~**Expected results:**~~  
+~~&emsp;The application notifies the user that biometric authentication has failed, because the saved PIN1 is invalid.~~  
+~~&emsp;The application cancels the authentication process.~~  
+~~&emsp;The application turns off biometric authentication mode in the settings until a new PIN1 is saved to this feature in order to avoid future use of this feature with an invalid PIN1.~~  
 
 # **Test Case #4**  
 **Use Case being tested:**  
