@@ -6,7 +6,7 @@ The user experience of the mobile application has been gone through big changes.
 * The CAN is now saved automatically when the user has entered a 6 digit input to the CAN field.
 * The PIN 1 notification dialogue has been replaced with a switch toggle that enables saving the PIN 1. The toggle state is persistent so it is not necessary to turn it off each time the application has been launched.
 * The features that have been implemented so far should be now bug free.
-* The application listens to the NFC adapter changes in the reader mode. 
+* The application listens to the NFC adapter changes in the reader mode, which means that if the user forgots to turn NFC it is not necessary to restart the app when in the reader mode.
 
 In addition the documentation has been updated to reflect the current state of the development.
 
