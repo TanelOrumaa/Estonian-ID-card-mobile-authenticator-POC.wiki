@@ -10,6 +10,7 @@ Welcome to the Estonian-ID-card-mobile-authenticator-POC wiki!
 * [User Stories](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/User-stories)
 * [Use Cases](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Cases)
 * [Use Case Tests](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Use-Case-Tests)
+* [Test Reports](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Test-reports)
 
 
 **Other course related materials**
