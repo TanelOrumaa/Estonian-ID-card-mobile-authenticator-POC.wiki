@@ -337,7 +337,7 @@ The application’s home screen is active.
 ___
 **Main success scenario test:**  
 &emsp;1. The user opens the app's settings and chooses to save the PIN 1 of the ID card.  
-&emsp;2. The user enters PIN 1 with a length 4..12.
+&emsp;2. The user enters PIN 1 with a length 4..12.  
 &emsp;3. The user clicks on the 'continue' button.
 
 **Expected results:**  
