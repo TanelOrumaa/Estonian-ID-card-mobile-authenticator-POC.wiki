@@ -1,6 +1,8 @@
 | Test Case ID | Related requirements | Initial system state / input (data, action) | Expected system state/outputs | Actual Result | Fix? | Result after fix |
 |---|---|---|---|---|---|---|
-|TC #1|UC #5|**Success scenario test:** User with a valid Estonian ID card and saved CAN reads the ID card with the application.|The personal information from the ID card is displayed.|Expected result|No|Fix not needed|
+|TC #1|UC #5|**Success scenario test:** User with a valid Estonian ID card and saved CAN reads the ID card with the application.|The personal information from the ID card is displayed.|Expected result|No|Fixing not needed|
+|---|---|**Extension test:** User with a valid Estonian ID card uses the wrong CAN to read the ID card info.|The user is notified that the CAN is wrong and the CAN is deleted from the application.|Expected result|No|Fixing not needed|
+|---|---|**Extension test:** User with a valid Estonian ID cards removes it immediately when the card has been detected.|The user is notified that the ID card was removed too quickly.|Exected result|No|Fixing not needed|
 |TC #2|UC #4|---|---|---|---|---|
 |TC #4|UC #7|---|---|---|---|---|
 |TC #5|UC #8|---|---|---|---|---|
