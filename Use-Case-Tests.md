@@ -134,7 +134,7 @@ ___
 &emsp;The website should inform the user that it has received the necessary information.
 ___
 **Extension test:** The authentication application is not found  
-&emsp;1. ...
+&emsp;1. ...  
 
 **Expected results:**  
 &emsp;Nothing happens. 
@@ -153,7 +153,7 @@ ___
 **Expected results:**  
 &emsp;The application cancels the authentication process and directs the user back to the website.  
 ___
-**Extension test:** CAN does not match the ID card 
+**Extension test:** CAN does not match the ID card  
 &emsp;1. ...  
 &emsp;2. The authentication application opens and the user enters a CAN that does not match the CAN of the ID card.    
 &emsp;4. ...
