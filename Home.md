@@ -16,3 +16,4 @@ Welcome to the Estonian-ID-card-mobile-authenticator-POC wiki!
 **Other course related materials**
 * [Peer Review](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Peer-review-for-%22STELLA-app%22-project)
 * [Peer Review Response](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Peer-Review-Response)
+* [Comparison Table](https://github.com/TanelOrumaa/Estonian-ID-card-mobile-authenticator-POC/wiki/Comparison-with-other-solutions)
