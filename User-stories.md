@@ -130,7 +130,9 @@ As a user, I want the application to display public information about my ID card
 * [View for displaying public info](https://i.imgur.com/WqX4pmH.png)
 
 ### USF11 (new)
-As a user, I want the application to be able to save PIN 1, so that I don't have to enter it every time when I use the application for authentication.
+As a user, I want the application to be able to save PIN 1, so that I don't have to enter it every time when I use the application for authentication.  
+
+_The feature was implemented previously, but was missing a user story._
 
 # **Non-functional Requirements**
 
