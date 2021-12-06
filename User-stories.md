@@ -1,4 +1,4 @@
-Note: While some user stories have tasks and UI mockups attached, not all tasks and UI mockups are created yet, so this page is WIP.
+**Note**: Functional requirements that have not been implemented by the iteration 4 deadline have been striked through. They have not been removed completely as these requirements might be implemented in the future.
 
 # **Functional Requirements**
 ## _Feature - authentication app user experience_
@@ -58,8 +58,8 @@ As a user, I want to use the authentication app for authenticating myself on a w
 **Relevant mockups**
 * [Asking for PIN 1 (also above at USF2)](https://i.imgur.com/Z5DIeiO.png)
 
-### USF6
-As a user, I want to use the authentication app to give a signature while on a website in a mobile browser with an Estonian ID card, so that I can verify that the functionality works on the test website.
+### ~~USF6~~
+~~As a user, I want to use the authentication app to give a signature while on a website in a mobile browser with an Estonian ID card, so that I can verify that the functionality works on the test website.~~
 
 **Relevant tasks**
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
@@ -90,8 +90,8 @@ As a user, I want to use the authentication app for authenticating myself in a m
 **Relevant mockups**
 * [Asking for PIN 1 (also above at USF2)](https://i.imgur.com/Z5DIeiO.png)
 
-### USF8
-As a user, I want to use the authentication app to give a signature in a mobile app with an Estonian ID card, so that I can verify that the functionality works on the test app.
+### ~~USF8~~
+~~As a user, I want to use the authentication app to give a signature in a mobile app with an Estonian ID card, so that I can verify that the functionality works on the test app.~~
 
 **Relevant tasks**
 * [MOB-16](https://tvp-mobile-authentication.atlassian.net/browse/MOB-16)
@@ -208,8 +208,8 @@ As a user, I want the application to support Estonian and English languages, so 
 * [MOB-10](https://tvp-mobile-authentication.atlassian.net/browse/MOB-10)
 * [MOB-37](https://tvp-mobile-authentication.atlassian.net/browse/MOB-37)
 
-### USN12
-As a developer, I want the mobile app to return an error code when problems occur, so that I can handle various situations in my own app or on my website.
+### ~~USN12~~
+~~As a developer, I want the mobile app to return an error code when problems occur, so that I can handle various situations in my own app or on my website.~~
 
 **Relevant tasks**
 * [MOB-25](https://tvp-mobile-authentication.atlassian.net/browse/MOB-25)
