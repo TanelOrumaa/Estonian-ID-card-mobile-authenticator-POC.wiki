@@ -37,5 +37,3 @@ Mobile Authentication project fulfilled the purpose of the POC, demonstrating th
 Next steps after the POC is to formalize the lessons learned when it comes to the web-eid protocol, the mobile app triggering protocol (custom URL handler format/QR format) and the web-eid.js library support for triggering non-extension agents via QR code generation and mobile app link generation, with some developer helpers to smoothly detect mobile environments.
 
 The app itself can be further improved with integrated QR code reader, improved UX, and possibly a small rewrite for a version 1.0. An iOS application with similar capabilities would be great.
-
-Customer was satisfied with what we had finished. This section might be specified further, when we receive his official 'report' on us.
